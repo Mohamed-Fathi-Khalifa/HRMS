@@ -52,14 +52,13 @@ public class AccountController : Controller
             if (roles.Contains("Admin"))
                 return RedirectToAction("Index", "Dashboard", new { area = "Admin" });
 
-            if (roles.Contains("Teacher"))
-                return RedirectToAction("Index", "Dashboard", new { area = "Teacher" });
+            if (roles.Contains("Employee"))
+                return RedirectToAction("Index", "Dashboard", new { area = "Employee" });
 
-            if (roles.Contains("Student"))
-                return RedirectToAction("Index", "Dashboard", new { area = "Student" });
+            if (roles.Contains("HumanResources"))
+                return RedirectToAction("Index", "Dashboard", new { area = "HumanResources" });
 
-            if (roles.Contains("Parent"))
-                return RedirectToAction("Index", "Dashboard", new { area = "Parent" });
+
 
             // Default fallback
             return RedirectToAction("Index", "Home");

@@ -1,0 +1,70 @@
+﻿@* 📁 HRMS/Areas/SuperAdmin/Views/Shared/_NavbarSuperAdmin.cshtml *@
+<nav class="mt-2">
+    <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+
+        <!-- Dashboard -->
+        <li class="nav-item">
+            <a asp-area="SuperAdmin" asp-controller="Dashboard" asp-action="Index" class="nav-link">
+                <i class="nav-icon bi bi-speedometer2"></i>
+                <p>Dashboard</p>
+            </a>
+        </li>
+
+        <!-- Departments -->
+        <li class="nav-item">
+            <a asp-area="SuperAdmin" asp-controller="Departments" asp-action="Index" class="nav-link">
+                <i class="nav-icon bi bi-building"></i>
+                <p>Departments</p>
+            </a>
+        </li>
+
+        <!-- Employees -->
+        <li class="nav-item">
+            <a asp-area="SuperAdmin" asp-controller="Employees" asp-action="Index" class="nav-link">
+                <i class="nav-icon bi bi-people"></i>
+                <p>Employees</p>
+            </a>
+        </li>
+
+        <!-- Job Titles -->
+        <li class="nav-item">
+            <a asp-area="SuperAdmin" asp-controller="JobTitles" asp-action="Index" class="nav-link">
+                <i class="nav-icon bi bi-briefcase"></i>
+                <p>Job Titles</p>
+            </a>
+        </li>
+
+        <!-- Leave Management -->
+        <li class="nav-item menu-open">
+            <a href="#" class="nav-link">
+                <i class="nav-icon bi bi-calendar-check"></i>
+                <p>
+                    Leave Management
+                    <i class="nav-arrow bi bi-chevron-right"></i>
+                </p>
+            </a>
+            <ul class="nav nav-treeview" style="display: block;">
+                <li class="nav-item">
+                    <a asp-area="SuperAdmin" asp-controller="LeaveRequests" asp-action="Index" class="nav-link">
+                        <i class="bi bi-circle nav-icon"></i>
+                        <p>Requests</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a asp-area="SuperAdmin" asp-controller="LeaveTypes" asp-action="Index" class="nav-link">
+                        <i class="bi bi-circle nav-icon"></i>
+                        <p>Types</p>
+                    </a>
+                </li>
+            </ul>
+        </li>
+
+        <!-- Settings -->
+        <li class="nav-item">
+            <a asp-area="SuperAdmin" asp-controller="Settings" asp-action="Index" class="nav-link">
+                <i class="nav-icon bi bi-gear"></i>
+                <p>Settings</p>
+            </a>
+        </li>
+    </ul>
+</nav>

@@ -1,0 +1,170 @@
+﻿@* 📁 HRMS/Areas/HR/Views/Shared/_NavbarHR.cshtml *@
+
+<nav class="mt-2">
+	<ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu">
+
+		<!-- Dashboard -->
+		<li class="nav-item">
+			<a asp-area="HR" asp-controller="Dashboard" asp-action="Index" class="nav-link">
+				<i class="nav-icon bi bi-speedometer2"></i>
+				<p>Dashboard</p>
+			</a>
+		</li>
+
+		<!-- Profile -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-person-circle"></i>
+				<p>
+					Profile
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Profile" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>My Profile</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Profile" asp-action="Notifications" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Notifications</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+
+		<!-- Employees Management -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-people-fill"></i>
+				<p>
+					Employees
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Employee" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Manage Employees</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Department" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Departments</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="JobTitle" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Job Titles</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+
+		<!-- Attendance -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-calendar-check"></i>
+				<p>
+					Attendance
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Attendance" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>View Attendance</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Attendance" asp-action="Report" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Generate Report</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+
+		<!-- Leave Management -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-door-open"></i>
+				<p>
+					Leave Requests
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Leave" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>All Requests</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Leave" asp-action="Pending" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Pending Approvals</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+
+		<!-- Payroll -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-cash-stack"></i>
+				<p>
+					Payroll
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Payroll" asp-action="Index" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Generate Payslips</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Payroll" asp-action="History" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Payslip History</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+
+		<!-- Reports -->
+		<li class="nav-item menu-open">
+			<a href="#" class="nav-link">
+				<i class="nav-icon bi bi-bar-chart-line"></i>
+				<p>
+					Reports
+					<i class="nav-arrow bi bi-chevron-right"></i>
+				</p>
+			</a>
+			<ul class="nav nav-treeview" style="display: block;">
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Reports" asp-action="EmployeeReport" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Employee Reports</p>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a asp-area="HR" asp-controller="Reports" asp-action="SalaryReport" class="nav-link">
+						<i class="nav-icon bi bi-circle"></i>
+						<p>Salary Reports</p>
+					</a>
+				</li>
+			</ul>
+		</li>
+	</ul>
+</nav>
